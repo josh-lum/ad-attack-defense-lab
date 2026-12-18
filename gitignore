@@ -1,0 +1,24 @@
+# ISOs and VM images
+*.iso
+*.qcow2
+*.img
+*.vmdk
+*.vhdx
+
+# secrets / credentials
+docs/lab-credentials.md
+secrets/
+*.kdbx
+*.key
+*.pem
+id_rsa*
+
+# attack loot / crackable material
+loot/
+*.ntds
+*.hash
+*.potfile
+
+# OS cruft
+.DS_Store
+Thumbs.db
