@@ -2,7 +2,7 @@
 
 Stand up a small Active Directory domain, attack it from Kali, detect the attacks in Windows logs, then harden the domain and show the before/after — all on a single laptop under KVM/virt-manager.
 
-> Portfolio project by **[your name]** · CSUMB CS (Networks & Security) · builds on a Security+ (SY0-701) capstone lab.
+> Portfolio project by Joshua Lum · builds on a Security+ (SY0-701) capstone lab.
 
 ![status](https://img.shields.io/badge/status-in%20progress-yellow)
 
@@ -110,6 +110,4 @@ Running log of what broke and how I fixed it → [`docs/problems-and-fixes.md`](
 
 virt-manager / KVM · Windows Server 2025 · Windows 10 Enterprise · Kali Linux · Impacket · NetExec · BloodHound · kerbrute · hashcat · Sysmon · Windows Event Viewer
 
-## Author
 
-**[your name]** — [LinkedIn] · [GitHub]
